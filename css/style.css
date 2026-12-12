@@ -1,0 +1,9 @@
+:root{
+  --bg:#FFFBF5;--text:#7A5C4D;--pink:#F8D7D0;--gold:#F3D38A;--tint:#FFF1E6;
+  --accent:#C0594C;--card:#FFFFFF;--line:#E3C4B5;--btn-text:#6B4226;
+  --foot-bg:#F8E3DA;--foot-text:#7A5C4D;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
