@@ -16,3 +16,11 @@ h2{font-size:2rem;font-weight:600;margin-bottom:1rem}
 h3{font-size:1.2rem;font-weight:600;margin-bottom:.4rem}
 a{color:inherit}
 section{max-width:1000px;margin:0 auto;padding:4rem 1.5rem;scroll-margin-top:1rem}
+
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.5rem;background:var(--bg);border-bottom:2px solid var(--gold)}
+.logo{font-size:1.5rem;font-weight:800;text-decoration:none}
+nav ul{display:flex;gap:1.5rem;align-items:center;list-style:none}
+nav a{text-decoration:none;font-weight:500;padding:.3rem 0}
+nav a:hover{color:var(--accent);border-bottom:2px solid var(--gold)}
+nav a.nav-order{background:var(--pink);color:var(--btn-text);border:2px solid var(--line);border-radius:2rem;padding:.3rem 1.1rem}
+nav a.nav-order:hover{background:var(--gold);color:var(--btn-text)}
