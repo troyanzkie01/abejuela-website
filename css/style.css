@@ -24,3 +24,7 @@ nav a{text-decoration:none;font-weight:500;padding:.3rem 0}
 nav a:hover{color:var(--accent);border-bottom:2px solid var(--gold)}
 nav a.nav-order{background:var(--pink);color:var(--btn-text);border:2px solid var(--line);border-radius:2rem;padding:.3rem 1.1rem}
 nav a.nav-order:hover{background:var(--gold);color:var(--btn-text)}
+
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center}
+.tagline{max-width:34rem;margin-bottom:1.6rem}
+.hero-img{width:100%;max-width:380px;height:auto;justify-self:center}
