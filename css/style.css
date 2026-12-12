@@ -45,3 +45,10 @@ nav a.nav-order:hover{background:var(--gold);color:var(--btn-text)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem}
 .card{background:var(--card);border:2px solid var(--line);border-radius:1.2rem;padding:1.4rem}
 .card p{font-size:.9rem}
+
+.order{text-align:center}
+.order p{max-width:34rem;margin:0 auto 1.4rem}
+
+.site-footer{background:var(--foot-bg);color:var(--foot-text);text-align:center;padding:1.8rem 1.5rem;font-size:.9rem}
+.site-footer p{margin-bottom:.3rem}
+.site-footer a:hover{color:var(--gold)}
